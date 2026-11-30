@@ -779,6 +779,18 @@ a.partner-card:hover { border-color: var(--muted); }
 .partner-card-logo { background: var(--night); border-radius: 10px; padding: 12px; }
 .partner-card-logo img[src$="/duexso-logo.png"],
 .film-partner img[src$="/duexso-logo.png"] { background: var(--white); border-radius: 4px; padding: 4px; }
+/* Show the official mark from the original profile artwork, above its contact text. */
+.partner-card-logo:has(img[src$="/kris-art-logo.jpg"]) { position: relative; overflow: hidden; }
+.partner-card-logo img[src$="/kris-art-logo.jpg"] {
+  position: absolute;
+  width: 310px;
+  height: auto;
+  max-width: none;
+  max-height: none;
+  left: 50%;
+  top: -47px;
+  transform: translateX(-50%);
+}
 @media (max-width: 760px) {
   .hero-mark { display: none; }
   .hero { padding-bottom: 22px; }
