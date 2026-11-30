@@ -19,5 +19,10 @@
     "name": "PSZOK",
     "logo": "/assets/media/pronatura-logo.png",
     "website": "https://www.czystabydgoszcz.pl/odpady-komunalne/deklaracje-harmonogramy-oplaty-obowiazki-pszok-i-odbior-odpadow-komunalnych/pszok"
+  },
+  {
+    "name": "BNI LIONS",
+    "logo": "/assets/media/bni-logo.png",
+    "website": "https://bnipolska.pl/znajdz-grupe/lions"
   }
 ]
