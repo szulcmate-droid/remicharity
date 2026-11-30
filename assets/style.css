@@ -777,6 +777,8 @@ a.partner-card:hover { border-color: var(--muted); }
 }
 .film-partner img { width: 100%; height: 30px; object-fit: contain; }
 .partner-card-logo { background: var(--night); border-radius: 10px; padding: 12px; }
+.partner-card-logo img[src$="/duexso-logo.png"],
+.film-partner img[src$="/duexso-logo.png"] { background: var(--white); border-radius: 4px; padding: 4px; }
 @media (max-width: 760px) {
   .hero-mark { display: none; }
   .hero { padding-bottom: 22px; }
