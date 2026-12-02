@@ -41,6 +41,7 @@
   },
   {
     "name": "Pośrednictwo Finansowe Monika Gniffke",
+    "logo": "/assets/media/monika-gniffke-logo.png",
     "website": "https://www.facebook.com/finanseMonikaGniffke/?locale=pl_PL"
   },
   {
@@ -57,5 +58,10 @@
     "name": "Nowoczesne Budownictwo – Napoleon Brzykcy",
     "logo": "/assets/media/nowoczesne-budownictwo-logo.webp",
     "website": "https://nowoczesnebudownictwo.com.pl/"
+  },
+  {
+    "name": "Polski Bar",
+    "logo": "/assets/media/polski-bar-logo.png",
+    "website": "https://www.polskibar.pl/"
   }
 ]
