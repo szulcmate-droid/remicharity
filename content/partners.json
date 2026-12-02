@@ -38,5 +38,24 @@
     "name": "Forma Meble",
     "logo": "/assets/media/forma-meble-logo.png",
     "website": "https://formameble.pl/"
+  },
+  {
+    "name": "Pośrednictwo Finansowe Monika Gniffke",
+    "website": "https://www.facebook.com/finanseMonikaGniffke/?locale=pl_PL"
+  },
+  {
+    "name": "DM Projekt",
+    "logo": "/assets/media/dm-projekt-logo.jpg",
+    "website": "https://ppi-dmprojekt.pl/"
+  },
+  {
+    "name": "Transport Ciężarowy Hubert Jazienicki",
+    "logo": "/assets/media/jazienicki-logo.png",
+    "website": "http://www.jazienicki.com/"
+  },
+  {
+    "name": "Nowoczesne Budownictwo – Napoleon Brzykcy",
+    "logo": "/assets/media/nowoczesne-budownictwo-logo.webp",
+    "website": "https://nowoczesnebudownictwo.com.pl/"
   }
 ]
