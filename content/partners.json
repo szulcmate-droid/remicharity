@@ -63,5 +63,10 @@
     "name": "Polski Bar",
     "logo": "/assets/media/polski-bar-logo.png",
     "website": "https://www.polskibar.pl/"
+  },
+  {
+    "name": "Szymon Woźniak Racing",
+    "logo": "/assets/media/szymon-wozniak-logo.png",
+    "website": "https://szymonwozniak.com/"
   }
 ]
