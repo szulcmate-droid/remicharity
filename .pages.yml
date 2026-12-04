@@ -163,6 +163,5 @@ content:
       - name: website
         label: Adres strony internetowej
         type: string
-        required: true
-        description: Wpisz pełny adres strony firmy, zaczynając od https:// lub http://.
+        description: Opcjonalny pełny adres strony firmy, zaczynający się od https:// lub http://.
       - { name: description, label: Krótki opis, type: text }
