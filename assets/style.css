@@ -778,6 +778,7 @@ a.partner-card:hover { border-color: var(--muted); }
 .film-partner img { width: 100%; height: 30px; object-fit: contain; }
 .partner-card-logo { background: var(--night); border-radius: 10px; padding: 12px; }
 .partner-card-logo img[src$="/duexso-logo.png"],
+.partner-card-logo img[src$="/komfortowe-instalacje-logo.png"],
 .film-partner img[src$="/duexso-logo.png"] { background: var(--white); border-radius: 4px; padding: 4px; }
 /* Show the official mark from the original profile artwork, above its contact text. */
 .partner-card-logo:has(img[src$="/kris-art-logo.jpg"]) { position: relative; overflow: hidden; }

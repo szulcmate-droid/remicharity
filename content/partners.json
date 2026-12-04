@@ -73,5 +73,10 @@
     "name": "Magia Art",
     "logo": "/assets/media/magia-art-logo.png",
     "website": "https://www.facebook.com/magiaartbydgoszcz"
+  },
+  {
+    "name": "Komfortowe Instalacje",
+    "logo": "/assets/media/komfortowe-instalacje-logo.png",
+    "website": "https://komfortoweinstalacje.pl/"
   }
 ]
